@@ -592,6 +592,10 @@ footer.footer {
     
     @media (min-width: 640px) {
       grid-template-columns: repeat(2, 1fr);
+      
+      .fund-item:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+      }
     }
   }
   
