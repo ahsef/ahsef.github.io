@@ -39,7 +39,7 @@ For current instructions on any of these options, please contact the AHSEF Treas
 
 AHSEF remains committed to prudent stewardship of its funds while continuing to support students and school priorities. We are hopeful that more Old Boys and friends of Alliance High School will strengthen this work through continued contributions, helping expand the Fund's long-term impact for future generations.
 
-The full Q3 2026 Financial Update is available at [this link](/financial/2026_Q3_Financial_Update.pdf).
+The 2026 Year-End Financial Report is available at [this link](/financial/AHSEF_2026_Year_End_Financial_Report.pdf).
 
 Jacob Sitati
 Treasurer, Alliance High School Endowment Fund (AHSEF)
