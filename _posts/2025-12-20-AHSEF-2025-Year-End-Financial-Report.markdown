@@ -38,7 +38,7 @@ The report outlines multiple giving options, including:
 
 Thank you for your continued support and stewardship; your contributions help sustain scholarships and priority needs for Alliance High School students and the broader community. Please do not hesitate to reach out if you have any questions about the report, the funds, or giving options.
 
-The full 2025 Year-End Financial Report is available at [this link](/financial/2025_Year_End_Financial_Report.pdf).
+The full 2025 Year-End Financial Report is available at [this link](/financial/AHSEF_2025_Year_End_Financial_Report.pdf).
 
 Jacob Sitati
 Treasurer, Alliance High School Endowment Fund (AHSEF)
